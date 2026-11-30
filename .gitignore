@@ -1,4 +1,5 @@
-.env
+data/
 chroma_db/
+cognitive_vault.db
+.env
 __pycache__/
-.DS_Store
